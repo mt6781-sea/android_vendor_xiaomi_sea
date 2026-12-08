@@ -33025,15 +33025,6 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "mtkpower_applist-mtk-default.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "SoterProvisioningTool",
     owner: "xiaomi",
