@@ -557,6 +557,9 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-impl \
     vendor.mediatek.hardware.videotelephony-impl \
     vulkan.mali \
+    libaudiopreprocessing_mtk \
+    libmisoundfx_aidl \
+    vendor.mediatek.hardware.videotelephony-V1-ndk_vendor \
     imx355_ultra_ofilm_mipi_raw_IdxMgr \
     imx355_ultra_ofilm_mipi_raw_tuning \
     imx471_front_ofilm_mipi_raw_IdxMgr \
